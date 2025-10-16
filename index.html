@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CME — Currency Middle East</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- مكتبة الرسم البياني -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <!-- شاشة التحميل -->
+  <div class="loader" id="loader">
+    <h1 class="logo-text">CME</h1>
+    <p class="sub-logo">Currency Middle East</p>
+  </div>
+
+  <header class="app-header fade-in">
+    <h1 class="app-title">محول العملات — CME</h1>
+    <button id="toggleTheme" title="تبديل الوضع">🌓</button>
+  </header>
+
+  <main class="container fade-in">
+    <div class="form-group">
+      <label for="fromCurrency">من العملة:</label>
+      <select id="fromCurrency"></select>
+    </div>
+
+    <div class="form-group">
+      <label for="toCurrency">إلى العملة:</label>
+      <select id="toCurrency"></select>
+    </div>
+
+    <div class="form-group">
+      <input type="number" id="amountInput" placeholder="أدخل المبلغ" />
+    </div>
+
+    <button id="convertBtn" class="convert-btn">تحويل الآن</button>
+
+    <div id="result" class="result"></div>
+    <div id="timestamp" class="timestamp"></div>
+    <div id="trend" class="trend"></div>
+
+    <!-- الرسم البياني -->
+    <section class="chart-section fade-in">
+      <h3>نظرة على آخر 7 أيام</h3>
+      <canvas id="priceChart" height="130"></canvas>
+    </section>
+
+    <!-- السجل -->
+    <section class="history-section fade-in">
+      <h4>آخر التحويلات</h4>
+      <ul id="history"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>CME — Currency Middle East 2025 ©</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
